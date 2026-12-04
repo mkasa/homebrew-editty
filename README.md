@@ -1,3 +1,11 @@
+> **This tap is retired.** editty now lives in [mkasa/homebrew-tap](https://github.com/mkasa/homebrew-tap):
+>
+> ```sh
+> brew uninstall mkasa/editty/editty   # if installed from this tap
+> brew untap mkasa/editty
+> brew tap mkasa/tap && brew trust mkasa/tap && brew install mkasa/tap/editty
+> ```
+
 # homebrew-editty
 
 Homebrew tap for [editty](https://github.com/mkasa/editty), a terminal video editor using the kitty graphics protocol.
